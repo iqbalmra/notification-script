@@ -1,0 +1,4 @@
+playwright
+python-dotenv
+playsound==1.2.2 
+pynput
